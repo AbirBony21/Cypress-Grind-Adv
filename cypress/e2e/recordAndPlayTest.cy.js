@@ -1,3 +1,5 @@
+/// <reference types="Cypress" />
+
 describe('Using Cypress Recorder for Tests', () => {
   it('Record Test1', () => {
     cy.visit('https://www.saucedemo.com')

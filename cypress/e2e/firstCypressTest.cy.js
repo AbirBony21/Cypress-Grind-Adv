@@ -1,3 +1,5 @@
+/// <reference types="Cypress" />
+
 describe('Writing and Executing Cypress Tests', () => {
 
   it('First Test', () => {
